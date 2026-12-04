@@ -1,0 +1,169 @@
+{
+    "defaults": {
+        "colours": {
+            "normal_bg": "#1c1216",
+            "hovered_bg": "#3a1219",
+            "disabled_bg": "#120c0e",
+            "selected_bg": "#5c0f1a",
+            "active_bg": "#7a1420",
+            "dark_bg": "#0d0809",
+            "disabled_dark_bg": "#0a0607",
+            "normal_text": "#e3d5b0",
+            "hovered_text": "#f5e6b8",
+            "disabled_text": "#6b5f55",
+            "selected_text": "#ffe9a8",
+            "active_text": "#ffffff",
+            "normal_text_shadow": "#000000c0",
+            "hovered_text_shadow": "#000000c0",
+            "disabled_text_shadow": "#00000080",
+            "selected_text_shadow": "#000000c0",
+            "active_text_shadow": "#000000c0",
+            "text_shadow": "#000000",
+            "normal_border": "#8a6d2f",
+            "hovered_border": "#d4af37",
+            "disabled_border": "#3a3128",
+            "selected_border": "#e8c55a",
+            "active_border": "#f0d77a",
+            "link_text": "#c9a14a",
+            "link_hover": "#f0d77a",
+            "link_selected": "#f0d77a",
+            "filled_bar": "#5a0a12,#b3202a,0",
+            "unfilled_bar": "#1a0d10",
+            "text_cursor": "#d4af37"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "16",
+            "bold": "0",
+            "italic": "0"
+        }
+    },
+    "#gothic_frame": {
+        "misc": {
+            "shape": "rectangle",
+            "border_width": "2",
+            "shadow_width": "3",
+            "shape_corner_radius": "0",
+            "text_horiz_alignment_padding": "12"
+        }
+    },
+    "button": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "normal_bg": "#2a1418,#160b0d,90",
+            "hovered_bg": "#5c0f1a,#2a0a0f,90",
+            "active_bg": "#8b1a1a,#4a0c12,90"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "18",
+            "bold": "1"
+        }
+    },
+    "label": {
+        "colours": {
+            "normal_text": "#e3d5b0",
+            "dark_bg": "#00000000"
+        },
+        "misc": {
+            "text_shadow_size": "1",
+            "text_shadow_offset": "2,2"
+        }
+    },
+    "#title_label": {
+        "colours": {
+            "normal_text": "#d4af37"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "40",
+            "bold": "1"
+        }
+    },
+    "panel": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "dark_bg": "#140c0ee6"
+        }
+    },
+    "window": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "dark_bg": "#120a0cf0"
+        }
+    },
+    "window.#title_bar": {
+        "colours": {
+            "normal_bg": "#4a0c12,#1c0709,90",
+            "hovered_bg": "#5c0f1a,#2a0a0f,90"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "18",
+            "bold": "1"
+        }
+    },
+    "text_box": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "dark_bg": "#0d0809f0"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "16"
+        }
+    },
+    "text_entry_line": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "dark_bg": "#0d0809"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "16"
+        }
+    },
+    "tool_tip": {
+        "misc": {
+            "rect_width": "200"
+        }
+    },
+    "tool_tip.text_box": {
+        "colours": {
+            "dark_bg": "#0d0809f5",
+            "normal_border": "#d4af37"
+        }
+    },
+    "progress_bar": {
+        "prototype": "#gothic_frame",
+        "colours": {
+            "normal_text": "#f5e6b8"
+        },
+        "font": {
+            "name": "georgia",
+            "size": "14",
+            "bold": "1"
+        }
+    },
+    "#health_bar": {
+        "colours": {
+            "filled_bar": "#5a060e,#aa121e,0",
+            "unfilled_bar": "#1a0a0c",
+            "normal_border": "#d4af37"
+        }
+    },
+    "#stamina_bar": {
+        "colours": {
+            "filled_bar": "#0a2870,#1e6edc,0",
+            "unfilled_bar": "#0a0d18",
+            "normal_border": "#d4af37"
+        }
+    },
+    "#mana_bar": {
+        "colours": {
+            "filled_bar": "#2a0f3d,#7b3fa8,0",
+            "unfilled_bar": "#110a16",
+            "normal_border": "#d4af37"
+        }
+    }
+}
