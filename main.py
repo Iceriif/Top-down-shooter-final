@@ -17,4 +17,4 @@ while game_running :
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             pygame.quit()
-            game_running = False 
+            game_running = False    
