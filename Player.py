@@ -21,6 +21,7 @@ stamina = 100
 health = 100
 player_speed = 0.3
 sprint_speed = 0.7
+
 #Player Conditions
 moving = True
 stamina_depleted = False
@@ -105,7 +106,5 @@ while running:
     pygame.draw.rect(screen, (0, 200, 255), player_rect)
 
 
-
     manager.draw_ui(screen)
     pygame.display.flip()
-    
