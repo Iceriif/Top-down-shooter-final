@@ -123,7 +123,7 @@ for i in range(5):
     spawn_enemy()
 
 while game_running:
-    dt = clock.tick(FPS)
+    dt = clock.tick(FPS) / 1000
     time_alive += dt
     enemy_damage_timer = max(0.0, enemy_damage_timer - dt)
 
